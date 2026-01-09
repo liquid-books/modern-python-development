@@ -1,0 +1,21 @@
+{
+  "name": "modern-python-development",
+  "version": "1.0.0",
+  "description": "An introduction to Python textbook for undergraduate students in south florida.",
+  "scripts": {
+    "start": "myst start",
+    "build": "myst build --html",
+    "clean": "myst clean --all"
+  },
+  "keywords": [
+    "liquid-books",
+    "myst",
+    "jupyter-book",
+    "documentation"
+  ],
+  "author": "Dr. Ernesto Lee",
+  "license": "MIT",
+  "devDependencies": {
+    "mystmd": "^1.0.0"
+  }
+}
