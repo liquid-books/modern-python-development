@@ -1,7 +1,7 @@
 {
   "name": "modern-python-development",
   "version": "1.0.0",
-  "description": "\nAn Introduction to Python book for undergraduate students at a Christian college.",
+  "description": "An Introduction to Python Textbook for Undergraduate College Students.",
   "scripts": {
     "start": "myst start",
     "build": "myst build --html",
